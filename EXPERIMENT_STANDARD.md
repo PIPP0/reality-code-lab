@@ -1,0 +1,5 @@
+# Experiment standard / Estándar de experimentos
+
+Every experiment must include a dynamic interactive 3D visualization where scientifically meaningful, with rotation, zoom, variable controls, units, model assumptions, and explicit distinction between illustrative geometry and measured data. Abstract experiments should use a clearly labeled 3D representation without implying physical dimensions. Include reproducible methods, controls, results, uncertainty and limitations. Visual controls must identify whether they affect numerical results or only the illustration.
+
+Cada experimento debe incluir una visualización 3D dinámica e interactiva, con rotación, zoom, variables, unidades, supuestos y distinción explícita entre ilustración y datos medidos. En experimentos abstractos, la representación 3D debe estar identificada como tal. Incluir métodos reproducibles, controles, resultados, incertidumbre y limitaciones. Identificar si los controles visuales modifican los resultados numéricos o solo la ilustración.
